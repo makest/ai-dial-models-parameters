@@ -11,9 +11,10 @@ from task.app.main import run
 # - gemini-2.5-pro
 
 run(
-    # TODO:
-    #  1. Provide `deployment_name` with model from the list above👆
-    #  2. Use `n` parameter with value in range from 1 to 5!
+    deployment_name='gpt-4o',
+    print_request=True,
+    print_only_content=True,
+    n=3,
 )
 
 # Pay attention to the number of choices in the response!
